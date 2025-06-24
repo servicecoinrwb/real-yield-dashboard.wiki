@@ -8,25 +8,25 @@ The security of the Service Kernel Framework and the safety of our users' funds 
 
 Third-party audits are a critical component of our security strategy. They provide an independent assessment of our smart contracts to identify potential vulnerabilities.
 
-*(Note to creator: This is the most important section. Please update it as soon as you have audit reports to share. Being upfront and transparent, even with minor findings and their remediations, builds significant trust.)*
-
-#### Audit #1: [Name of Audit Firm]
-* **Status:** `PLANNED / IN PROGRESS / COMPLETED`
-* **Scope:** `[List of smart contracts audited, e.g., InvestorVaultV2.sol, KernelSmartAccountV8.sol, etc.]`
-* **Report:** `[Awaiting link to the full, public audit report]`
-* **Summary of Findings:** `[Once the audit is complete, provide a high-level summary of the findings here. Detail any critical, high, or medium-risk issues found and explain the steps taken to remediate them.]`
+#### Audit #1: [Planned]
+* **Status:** `PLANNED`
+* **Scope:** `All V1 smart contracts: InvestorVaultV2.sol, KernelSmartAccountV8.sol, YieldVault.sol`
+* **Report:** `Awaiting engagement with a third-party audit firm. This section will be updated with the full report upon completion.`
 
 ---
 
 ### Bug Bounty Program
 
-We believe in the power of the community to help secure our protocol. We are establishing a bug bounty program to reward security researchers who discover and responsibly disclose vulnerabilities.
+We take security seriously and encourage the community to help us identify potential issues. While a formal, third-party bug bounty platform is being established, we are offering rewards for the responsible disclosure of critical vulnerabilities.
 
-*(Note to creator: If you have a program on a platform like Immunefi, link to it here. If not, you can state it's 'Coming Soon' or provide an email for secure disclosure.)*
+**Scope:**
+The scope of our bug bounty program includes all smart contracts currently deployed and listed within this repository.
 
-* **Status:** `Coming Soon`
-* **How to Report:** `[Details on how to securely and responsibly disclose a vulnerability will be provided here.]`
-* **Scope & Rewards:** `[Details on which contracts and assets are in scope and the reward structure will be provided here.]`
+**How to Report:**
+To report a vulnerability, please follow the exact instructions outlined in our official **[Security Policy](https://github.com/servicecoinrwb/real-yield-dashboard/blob/main/SECURITY.md)**. Reports submitted through other channels will not be considered.
+
+**Rewards:**
+Rewards will be paid out in USDC on a case-by-case basis, depending on the severity and impact of the vulnerability discovered. All reward decisions are at the discretion of the DAO.
 
 ---
 
@@ -44,6 +44,6 @@ While we work to secure the protocol, your personal security is also crucial. Pl
 To avoid scams, please only use our official channels:
 
 * **GitHub:** `https://github.com/servicecoinrwb/real-yield-dashboard`
-* **Website / Dashboard:** `[Your Official Website URL Here]`
-* **Twitter:** `[Your Official Twitter Handle Here]`
-* **Discord:** `[Your Official Discord Invite Link Here]`
+* **Website / Dashboard:** `[(https://serviceyield.net/)]`
+* **Twitter:** `[(https://x.com/ServiceCoin21)]`
+* **Discord:** `[troubleshooter_82]`
