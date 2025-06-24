@@ -20,7 +20,7 @@ To successfully invest, you will need three things ready:
 
 Navigate to our official web application.
 *(Note to creator: Replace "#" with the direct URL to your dashboard when it's live)*
-> **[Link to Your Real Yield Dashboard](https://github.com/servicecoinrwb/real-yield-dashboard#)**
+> **[Link to Your Real Yield Dashboard](https://serviceyield.net/)**
 
 **Step 2: Connect Your Wallet**
 
