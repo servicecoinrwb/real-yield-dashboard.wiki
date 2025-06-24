@@ -1,6 +1,6 @@
 # The Investor Vault (`InvestorVaultV2.sol`)
 
-The Investor Vault is the primary entry point for capital into the Service Kernel Framework. It is a secure smart contract designed to pool USDC from investors and deploy it to the [`KernelSmartAccount`](https://serviceyield.net/) to generate yield.
+The Investor Vault is the primary entry point for capital into the Service Kernel Framework. It is a secure smart contract designed to pool USDC from investors and deploy it to the [`KernelSmartAccount`](https://github.com/servicecoinrwb/real-yield-dashboard/wiki/The-Kernel-Smart-Account) to generate yield.
 
 ---
 
