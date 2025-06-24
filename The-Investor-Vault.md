@@ -17,7 +17,7 @@ The `InvestorVaultV2.sol` contract is responsible for several critical operation
 
 Here is a step-by-step walkthrough of how an investor interacts with the vault:
 
-1.  **Connect & Deposit:** An investor first connects their wallet to the [Real Yield Dashboard](https://github.com/servicecoinrwb/real-yield-dashboard). They then navigate to the deposit section and specify the amount of USDC they wish to invest. Upon confirming the transaction, their USDC is transferred into the `InvestorVault`.
+1.  **Connect & Deposit:** An investor first connects their wallet to the [Real Yield Dashboard](https://serviceyield.net/). They then navigate to the deposit section and specify the amount of USDC they wish to invest. Upon confirming the transaction, their USDC is transferred into the `InvestorVault`.
 
 2.  **Receive Vault Shares:** In return for their deposit, the vault automatically mints and sends vault-specific "share" tokens to the investor's wallet. The number of shares received depends on the amount of their deposit relative to the total assets in the vault at that time.
 
