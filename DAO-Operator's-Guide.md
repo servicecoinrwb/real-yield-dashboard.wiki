@@ -42,7 +42,7 @@ The DAO holds the keys to the protocol's emergency functions.
 All administrative actions should follow the established governance framework to ensure transparency and consensus.
 
 *(Note to creator: Please update the section below to reflect your specific governance process, e.g., your Snapshot page, discussion forum, and voting requirements.)*
-> 1.  **Proposal:** A formal proposal is submitted on the DAO's governance forum [Link to Forum].
+> 1.  **Proposal:** A formal proposal is submitted on the DAO's governance forum [(https://snapshot.box/#/s:servicecoin.eth)].
 > 2.  **Discussion:** A period of community discussion and debate takes place.
 > 3.  **On-Chain Vote:** A formal vote is conducted via Snapshot or another on-chain voting tool.
 > 4.  **Execution:** If the vote passes, the transaction is executed by the DAO's multi-sig wallet.
